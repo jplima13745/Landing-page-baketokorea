@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BaketoKorea - Doces e Salgados para a JMJ 2027</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Favicon (Exemplo) -->
+    <link rel="icon" href="https://placehold.co/32x32/F9A8D4/4A2C2A?text=BK" type="image/png">
+
+    <style>
+        /* Estilo para a fonte Inter */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Efeito de fundo gradiente animado */
+        .animated-gradient {
+            background: linear-gradient(-45deg, #f9a8d4, #fde68a, #a7f3d0, #bfdbfe);
+            background-size: 400% 400%;
+            animation: gradient 15s ease infinite;
+        }
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+    </style>
+</head>
+<body class="bg-pink-50 text-gray-800">
+
+    <!-- CABEÇALHO -->
+    <header class="bg-white/80 backdrop-blur-md shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-extrabold text-pink-500">BaketoKorea</a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#sobre" class="text-gray-600 hover:text-pink-500 transition duration-300">Nossa Missão</a>
+                <a href="#cardapio" class="text-gray-600 hover:text-pink-500 transition duration-300">Cardápio</a>
+                <a href="#contato" class="text-gray-600 hover:text-pink-500 transition duration-300">Como Pedir</a>
+            </nav>
+            <a href="#cardapio" class="hidden md:block bg-pink-500 text-white font-bold py-2 px-4 rounded-full hover:bg-pink-600 transition duration-300 shadow-lg">
+                Fazer Pedido
+            </a>
+            <!-- Menu Mobile (Hamburguer) -->
+            <button id="mobile-menu-button" class="md:hidden text-gray-700 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+        <!-- Navegação Mobile -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pt-2 pb-4">
+            <a href="#sobre" class="block py-2 text-gray-600 hover:text-pink-500">Nossa Missão</a>
+            <a href="#cardapio" class="block py-2 text-gray-600 hover:text-pink-500">Cardápio</a>
+            <a href="#contato" class="block py-2 text-gray-600 hover:text-pink-500">Como Pedir</a>
+            <a href="#cardapio" class="mt-4 block w-full text-center bg-pink-500 text-white font-bold py-2 px-4 rounded-full hover:bg-pink-600 transition duration-300">
+                Fazer Pedido
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <!-- SEÇÃO HERO -->
+        <section class="relative h-[60vh] md:h-[80vh] flex items-center justify-center text-center text-white px-6">
+            <div class="absolute inset-0 bg-black opacity-40"></div>
+            <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?q=80&w=2573&auto=format&fit=crop" 
+                 onerror="this.onerror=null;this.src='https://placehold.co/1920x1080/000000/FFFFFF?text=BaketoKorea';"
+                 alt="Doces e salgados variados" 
+                 class="absolute inset-0 w-full h-full object-cover">
+            <div class="relative z-10">
+                <h1 class="text-4xl md:text-6xl lg:text-7xl font-extrabold tracking-tight drop-shadow-lg">Sabor que nos leva mais longe</h1>
+                <p class="mt-4 text-lg md:text-2xl max-w-3xl mx-auto drop-shadow-md">Compre nossos doces e salgados e nos ajude a realizar o sonho de participar da Jornada Mundial da Juventude 2027 na Coreia do Sul!</p>
+                <a href="#cardapio" class="mt-8 inline-block bg-pink-500 text-white font-bold py-3 px-8 rounded-full text-lg hover:bg-pink-600 transform hover:scale-105 transition duration-300 shadow-xl">
+                    Conheça nosso cardápio
+                </a>
+            </div>
+        </section>
+
+        <!-- SEÇÃO SOBRE NOSSA MISSÃO -->
+        <section id="sobre" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800">Nossa Missão: Rumo à Coreia do Sul!</h2>
+                    <p class="mt-4 text-lg text-gray-600 max-w-2xl mx-auto">Uma jornada de fé, união e muito sabor.</p>
+                </div>
+                <div class="flex flex-col md:flex-row items-center gap-12">
+                    <div class="md:w-1/2">
+                        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=2670&auto=format&fit=crop" 
+                             onerror="this.onerror=null;this.src='https://placehold.co/600x400/F9A8D4/4A2C2A?text=Nossa+Causa';"
+                             alt="Grupo de jovens felizes" 
+                             class="rounded-2xl shadow-lg w-full h-auto">
+                    </div>
+                    <div class="md:w-1/2 text-gray-700 space-y-4 text-lg">
+                        <p>Somos um grupo de jovens dedicados, sonhando em participar da <strong>Jornada Mundial da Juventude (JMJ) de 2027</strong>, que acontecerá na Coreia do Sul. Este é um evento transformador, uma oportunidade única de crescimento espiritual e de encontro com jovens católicos do mundo todo.</p>
+                        <p>Para arrecadar os fundos necessários para a viagem, criamos a <strong>BaketoKorea</strong>. Cada doce e salgado que você compra é feito com muito carinho e nos aproxima um passo do nosso objetivo.</p>
+                        <p>Agradecemos imensamente seu apoio. Sua ajuda é o ingrediente principal da nossa jornada!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO CARDÁPIO -->
+        <section id="cardapio" class="py-20">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800">Nosso Cardápio Delicioso</h2>
+                    <p class="mt-4 text-lg text-gray-600 max-w-2xl mx-auto">Feito com amor, para uma causa especial.</p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                    <!-- Item 1: Brigadeiro -->
+                    <div class="bg-white rounded-2xl shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+                        <img src="https://images.unsplash.com/photo-1604321943809-9a4a75567554?q=80&w=2564&auto=format&fit=crop" 
+                             onerror="this.onerror=null;this.src='https://placehold.co/400x300/A78BFA/FFFFFF?text=Brigadeiro';"
+                             alt="Brigadeiros" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">Brigadeiro Gourmet</h3>
+                            <p class="text-gray-600 mb-4 text-sm">O clássico que todo mundo ama, em versão gourmet.</p>
+                            <div class="text-2xl font-extrabold text-pink-500">R$ 4,00 <span class="text-sm font-normal text-gray-500">/unid.</span></div>
+                        </div>
+                    </div>
+                    <!-- Item 2: Coxinha -->
+                    <div class="bg-white rounded-2xl shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+                        <img src="https://images.unsplash.com/photo-1574353494218-b248de7c9591?q=80&w=2574&auto=format&fit=crop" 
+                             onerror="this.onerror=null;this.src='https://placehold.co/400x300/FBBF24/FFFFFF?text=Coxinha';"
+                             alt="Coxinhas" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">Coxinha de Frango</h3>
+                            <p class="text-gray-600 mb-4 text-sm">Massa crocante por fora, recheio cremoso por dentro.</p>
+                            <div class="text-2xl font-extrabold text-pink-500">R$ 8,00 <span class="text-sm font-normal text-gray-500">/unid.</span></div>
+                        </div>
+                    </div>
+                    <!-- Item 3: Pão de Mel -->
+                    <div class="bg-white rounded-2xl shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+                        <img src="https://images.unsplash.com/photo-1621939512533-3c35467c6052?q=80&w=2574&auto=format&fit=crop" 
+                             onerror="this.onerror=null;this.src='https://placehold.co/400x300/8B5CF6/FFFFFF?text=Pão+de+Mel';"
+                             alt="Pão de Mel" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">Pão de Mel Recheado</h3>
+                            <p class="text-gray-600 mb-4 text-sm">Com um delicioso recheio de doce de leite e cobertura de chocolate.</p>
+                            <div class="text-2xl font-extrabold text-pink-500">R$ 7,00 <span class="text-sm font-normal text-gray-500">/unid.</span></div>
+                        </div>
+                    </div>
+                    <!-- Item 4: Empada -->
+                    <div class="bg-white rounded-2xl shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+                        <img src="https://images.unsplash.com/photo-1628833989028-5e48b557845c?q=80&w=2574&auto=format&fit=crop" 
+                             onerror="this.onerror=null;this.src='https://placehold.co/400x300/34D399/FFFFFF?text=Empada';"
+                             alt="Empada" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">Empada de Palmito</h3>
+                            <p class="text-gray-600 mb-4 text-sm">Massa que derrete na boca com recheio cremoso de palmito.</p>
+                            <div class="text-2xl font-extrabold text-pink-500">R$ 8,00 <span class="text-sm font-normal text-gray-500">/unid.</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO CONTATO / COMO PEDIR -->
+        <section id="contato" class="py-20 bg-white">
+            <div class="container mx-auto px-6 text-center">
+                <div class="animated-gradient p-8 md:p-12 rounded-2xl shadow-lg max-w-4xl mx-auto">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800">Gostou? Faça seu pedido!</h2>
+                    <p class="mt-4 text-lg text-gray-700 max-w-2xl mx-auto">É muito fácil encomendar nossas delícias e nos ajudar. Entre em contato pelo WhatsApp ou siga-nos no Instagram para novidades!</p>
+                    <div class="mt-8 flex flex-col sm:flex-row justify-center items-center gap-4">
+                        <a href="https://wa.me/5561993331251" target="_blank" class="w-full sm:w-auto flex items-center justify-center gap-3 bg-green-500 text-white font-bold py-3 px-6 rounded-full text-lg hover:bg-green-600 transform hover:scale-105 transition duration-300 shadow-xl">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.894 11.892-1.99 0-3.903-.52-5.586-1.456l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.886-.001 2.267.655 4.398 1.908 6.161l-1.317 4.834 4.884-1.286z"/></svg>
+                            Pedir no WhatsApp
+                        </a>
+                        <a href="https://instagram.com" target="_blank" class="w-full sm:w-auto flex items-center justify-center gap-3 bg-pink-500 text-white font-bold py-3 px-6 rounded-full text-lg hover:bg-pink-600 transform hover:scale-105 transition duration-300 shadow-xl">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.162 6.162 6.162 6.162-2.759 6.162-6.162-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4s1.791-4 4-4 4 1.79 4 4-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                            Siga no Instagram
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-2xl font-bold text-pink-400 mb-2">BaketoKorea</p>
+            <p>De um lanche hoje, nasce uma jornada amanhã.</p>
+            <p class="mt-4 text-sm text-gray-400">&copy; 2024 BaketoKorea. Todos os direitos reservados. Feito com ♥ para a JMJ 2027.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Script para o menu mobile
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html>
